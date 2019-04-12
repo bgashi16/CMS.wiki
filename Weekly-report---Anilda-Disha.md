@@ -1,0 +1,18 @@
+Week 1&2 
+We had our first meetings.
+We talked about what our software topic would be, all of us gave an idea, mine was to make a software about an alternative pharmacy, later on we decided on a school software, but after we decided to change it for several reasons.
+We opened github and got used to it, also learned how to use it.
+Also i kept doing some research on what would our system software be.
+
+Week 3
+We had another meeting. We decided we would make a Clinic Managment System. We contacted Intermedica and tried to gather some information on how a clinic works.
+We went through the general idea of how to make the software again in a more detailed way.
+We decided when our next meeting would be.
+
+Week 4
+We had our next meeting.
+Each of us was assigned a different task. My task focused on working on functional requirements together with one of our team members. 
+I also worked in some parts of the non-functional requirements. Specifically for standards compliance and portability.
+In the meantime i also prepared the sketches for our software. To do this i analysed the way the clinic works and how each of the employees communicates with each other. For this i needed to know which sector of the clinic was dependent on other sectors. 
+By gathering information and processing it with the team members we came up with the main scheme of the application, on how each employer will log in and in what parts of the app will the specific employer have access to. 
+Also it was figured that there should also be a system administrator that will have access to the entirety of the app. This means the administrator can add/delete and modify users and fields of the software.
