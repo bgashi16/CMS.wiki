@@ -1,0 +1,31 @@
+Week 1
+1. Meet with the team members 
+2. Talked with team members and decided about the project
+3. I learned GitHub commands and opened the account on it 
+4. I participated in the meeting
+5. I gave some idea about the topic of the project
+
+Week 2
+1. I gave some opinions about creating a software for a private school
+2. I went to talk and to ask the chosen school but they couldn't help me
+3. After that, the idea was to create a software about a private clinic
+4. I went to ask a private clinic in my town
+5. I talked with the manager of the clinic but the manager couldn't help me
+
+Week 3 
+1. I work on the document requirements
+2. I worked on security & safety and also I worked on data management
+3. On security and safety, I specified an app called Cloud Firestone Security Rules to protect our software
+4. I made Cloud Firestone Security Rules because it is flexible and allows me to protect the database also
+5. On data management, the same app will help our software
+6.I've also been thinking about the organization of the database
+
+Week 4
+1. I participated in the meeting
+2. I worked on some schemes (sketches) about the pages that the software will have
+3. Also, I worked with the drafts about Requirements Specifications
+4. I've been working with the organization of the database
+
+
+
+
