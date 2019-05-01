@@ -1,5 +1,5 @@
 Week 6
-1. MIDTERM WEEK
+1.MIDTERM WEEK
 
 Week 5
 1. I started learning UML, State Diagrams and Use Cases.
