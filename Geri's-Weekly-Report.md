@@ -1,16 +1,17 @@
-Week 1
-1. Meet with the team members 
-2. Talked with team members and decided about the project
-3. I learned GitHub commands and opened the account on it 
-4. I participated in the meeting
-5. I gave some idea about the topic of the project
+Week 6
+1. MIDTERM WEEK
 
-Week 2
-1. I gave some opinions about creating a software for a private school
-2. I went to talk and to ask the chosen school but they couldn't help me
-3. After that, the idea was to create a software about a private clinic
-4. I went to ask a private clinic in my town
-5. I talked with the manager of the clinic but the manager couldn't help me
+Week 5
+1. I started learning UML, State Diagrams and Use Cases.
+2. I  worked on the SElab.
+3. I understood the functionalities and how to implement them on project diagrams. 
+4. I'm studying for the midterm exam.
+
+Week 4
+1. I participated in the meeting
+2. I worked on some schemes (sketches) about the pages that the software will have
+3. Also, I worked with the drafts about Requirements Specifications
+4. I've been working with the organization of the database
 
 Week 3 
 1. I work on the document requirements
@@ -20,11 +21,21 @@ Week 3
 5. On data management, the same app will help our software
 6. I've also been thinking about the organization of the database
 
-Week 4
-1. I participated in the meeting
-2. I worked on some schemes (sketches) about the pages that the software will have
-3. Also, I worked with the drafts about Requirements Specifications
-4. I've been working with the organization of the database
+Week 2
+1. I gave some opinions about creating a software for a private school
+2. I went to talk and to ask the chosen school but they couldn't help me
+3. After that, the idea was to create a software about a private clinic
+4. I went to ask a private clinic in my town
+5. I talked with the manager of the clinic but the manager couldn't help me
+
+Week 1
+1. Meet with the team members 
+2. Talked with team members and decided about the project
+3. I learned GitHub commands and opened the account on it 
+4. I participated in the meeting
+5. I gave some idea about the topic of the project
+
+
 
 
 
