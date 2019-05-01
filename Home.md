@@ -11,9 +11,9 @@ I'm studying for the midterm exam.
 
 **Week 4**
 
-We did our own research and each member came with the information needed to fill the document requirements. 
+I did our own research and each member came with the information needed to fill the document requirements. 
 Everyone was assigned with 2-3 topics on the document. 
-Later we started working with the sketches. 
+Later I started working with the sketches. 
 
 **Week 3**
 
