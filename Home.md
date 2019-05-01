@@ -1,13 +1,3 @@
-**Week 6**
-
-MIDTERM WEEK
-
-**Week 5**
-
-I started studying UML. State Diagrams and Use Cases.
-I worked on the SElab.
-I understood the functionalities and how to implement them in the project diagrams.
-I'm studying for the midterm exam.
 
 **Week 4**
 
