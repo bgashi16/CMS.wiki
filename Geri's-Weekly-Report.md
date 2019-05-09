@@ -1,6 +1,6 @@
 Week 7
 1. I learned a lot about diagrams.
-2. I discussed with my team members about the problematics and the key points which of our work with diagrams.
+2. I discussed with my team members about the problematics and the key points of our work with diagrams.
 3. I had to work with Class Diagram which the team leader gave me.
 4. I made some practical examples with the different users.
 5. I watched some tutorials regarding with our project.  
