@@ -28,7 +28,7 @@ WEEK 6
 
 Midterm Week
 
-WEEk 7 & 8
+WEEK 7 & 8
 
 - Finished working on the user scenarios and use cases with Anilda.
 - Worked on the state diagrams as assigned.
