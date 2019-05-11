@@ -18,3 +18,17 @@ WEEK 4
 - Participated in group meetings.
 - Gathered information on the requirements for the software.
 - Was assigned to do the domain requirements on the document.
+
+WEEK 5
+
+- Started learning about the diagrams.
+- Started working on the user scenarios and use cases diagrams with Anilda.
+
+WEEK 6
+
+Midterm Week
+
+WEEk 7 & 8
+
+- Finished working on the user scenarios and use cases with Anilda.
+- Worked on the state diagrams as assigned.
