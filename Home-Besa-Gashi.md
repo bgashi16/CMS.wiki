@@ -1,3 +1,11 @@
+**Week 7 & 8**
+
+Continuously kept checking on each member for the work that had to be done, and if they would need help. 
+
+**Week 6**
+
+Midterm Week
+
 **Week 5**
 Started learning about the diagrams.
 I gave each member the diagrams they were responsible for: 
@@ -9,14 +17,6 @@ Geri: Class Diagram
 Ina: State Diagram
 Anilda: Activity Diagram
  
-**Week 6**
-
-Midterm Week
-
-**Week 7 & 8**
-
-Continuously kept checking on each member for the work that had to be done, and if they would need help. 
-
 **Week 4**
 
 We did our own research and each member came with the information needed to fill the document requirements. 
