@@ -1,3 +1,7 @@
+Week 8
+1. I finished the work that the team leader gave me 
+2. I finished the Class Diagram assignment
+
 Week 7
 1. I learned a lot about diagrams.
 2. I discussed with my team members about the problematics and the key points of our work with diagrams.
