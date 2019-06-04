@@ -1,3 +1,8 @@
+**Week 9 - 12** 
+Finished working on sequence diagram.
+I made sure that everybody was working on their tasks again based on what was needed to change. 
+Made the last changes to the requirements specification document.
+
 **Week 7 & 8**
 
 Continuously kept checking on each member for the work that had to be done, and if they would need help. 
