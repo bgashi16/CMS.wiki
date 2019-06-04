@@ -23,15 +23,19 @@ By gathering information and processing it with the team members we came up with
 Also it was figured that there should also be a system administrator that will have access to the entirety of the app. This means the administrator can add/delete and modify users and fields of the software.
 
 Week 5
+
 The team leader divided the work between the six of us.
 I started working on Scenarios and Use Cases together with Ina. 
 Also I started working on the activity diagrams all by myself.
 
 Week 6
+
 Midterm week.
 
 Week 8
+
 We finished our work on scenarios and use cases with Ina and also finished the activity diagrams that were assigned to me only.
 
 Week 9
+
 This week i started working a little bit on the code for our software. I started to create some of the front pages using HTML,CSS & Bootstrap. I also made some changes on the activity diagrams. We are still working on them.
