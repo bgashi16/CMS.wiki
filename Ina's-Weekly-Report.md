@@ -32,3 +32,8 @@ WEEK 7 & 8
 
 - Finished working on the user scenarios and use cases with Anilda.
 - Worked on the state diagrams as assigned.
+
+WEEK 9 - 12
+- Finished working on the state diagrams.
+- Continuously checked my work to try and improve it.
+- Made changes and improvements where I saw it fit.
