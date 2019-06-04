@@ -1,7 +1,9 @@
 **Week 9 - 12** 
+
 Finished working on sequence diagram.
 I made sure that everybody was working on their tasks again based on what was needed to change. 
 Made the last changes to the requirements specification document.
+During the last couple of weeks, the group members together with me, made clear what duties were to be worked on, and each of us worked by him/herself from home.
 
 **Week 7 & 8**
 
