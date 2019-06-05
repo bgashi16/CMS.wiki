@@ -39,3 +39,7 @@ We finished our work on scenarios and use cases with Ina and also finished the a
 Week 9
 
 This week i started working a little bit on the code for our software. I started to create some of the front pages using HTML,CSS & Bootstrap. I also made some changes on the activity diagrams. We are still working on them.
+
+
+Week 10-12
+I kept working on the code. In frontend I worked with html5, bootstrap, JavaScript and a little bit of Jquery/Ajax. In the backend I worked with php and mysql. Also after each function or page i kept testing my work, after several attempts on testing and coding i finished the code. I also finished the diagrams. I continously checked on my work.
