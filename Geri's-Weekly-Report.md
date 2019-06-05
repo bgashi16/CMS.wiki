@@ -1,3 +1,8 @@
+Week 9-12
+1. I finished working on class diagram
+2. I made some changes and improvements to it
+3. I did my part on the final draft of requirements, that was required by the professor
+
 Week 8
 1. I finished the work that the team leader gave me 
 2. I finished the Class Diagram assignment
